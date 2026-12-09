@@ -5,9 +5,9 @@ It uses web-based languages (PHP, CSS, JS, and MySQL) to power a dynamic vehicle
 In the vehicle catalog, it organizes product imagery and specifications across dedicated category pages (Cars.php, familycar.php, heavycar.php) to help customers compare Toyota models.
 
 Some bugs and structural redundancies are present due to the early prototype stage (such as duplicate database connection scripts db_connect.php and db_connection.php), and the improvements needed and noted are:   
-> Consolidating database connection files into a single configuration script.
-> Adding interactive filtering, search bars, and side-by-side vehicle comparison tools on the customer browsing pages.
-> Implementing user authentication and saved wishlists or test-drive scheduling for prospective buyers.
+1. Consolidating database connection files into a single configuration script.
+2. Adding interactive filtering, search bars, and side-by-side vehicle comparison tools on the customer browsing pages.
+3. Implementing user authentication and saved wishlists or test-drive scheduling for prospective buyers.
 
 To initialize:
 1. Clone the repository from GitHub into your local web server directory (e.g., htdocs for XAMPP) and configure the MySQL database in phpMyAdmin using the credentials in db_connect.php / db_connection.php.
